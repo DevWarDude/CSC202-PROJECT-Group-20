@@ -1,0 +1,13 @@
+Vocabulary Manager - User Guide
+
+Run the app:
+> python main.py
+
+Options:
+1. Add new word
+2. Review due words
+3. Analyze errors
+4. Generate report
+5. Save and exit
+
+Data saved in: data/vocab_data.json
